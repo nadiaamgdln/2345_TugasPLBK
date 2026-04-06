@@ -7,7 +7,7 @@ export default function SearchBar({ searchTerm, setSearchTerm }) {
       value={searchTerm}
       onChange={(e) => setSearchTerm(e.target.value)}
       className="input-pill"
-      style={{ background: '#fff' }}
+      style={{ background: "#fff" }}
     />
   );
 }
